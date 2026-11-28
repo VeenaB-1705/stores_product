@@ -12,11 +12,16 @@ for i in range(5):
     smartwatch_name = input("Enter smartwatch name:")
     smartwatch_price = int(input("Enter smartwatch price:"))
 
+    
+    bluetooth_name = input("Enter bluetooth name:")
+
     total = shoes_price + clothes_price + smartphone_price + smartwatch_price
 
     print("Shoes:", shoes_name, "Shoes Price:", shoes_price)
     print("Clothes:", clothes_name, "Clothes Price:", clothes_price)
     print("Smartphone:", smartphone_name, "Smartphone Price:", smartphone_price)
     print("Smartwatch:", smartwatch_name, "Smartwatch Price:", smartwatch_price)
+
+    print("Bluetooth:",bluetooth_name)
 
     print("Total:", total)
